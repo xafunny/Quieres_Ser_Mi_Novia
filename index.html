@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>¿Puedo ser tu novio?</title>
+</head>
+<body>
+    <div class="container">
+        <div class="tenor-gif-embed" data-postid="20422638" data-share-method="host" data-aspect-ratio="1.28351" data-width="100%">
+            <a href="https://tenor.com/es-US/view/letter-loveletter-i3you-love-love-you-gif-20422638">Letter Love GIF</a>
+            from <a href="https://tenor.com/search/letter-gifs">Letter GIFs</a>
+        </div>
+        <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+        <h1>¿Puedo ser tú novio? 🥰</h1>
+        <p>Eres la chica mas linda del mundo❤️</p>
+        <div class="btn">
+            <a href="si.html">SI</a>
+            <a href="no1.html">NO</a>
+        </div>
+    </div>
+
+    <script>
+        const numEstrellas = 150;
+        for (let i = 0; i < numEstrellas; i++) {
+            const star = document.createElement('div');
+            star.classList.add('star');
+
+            const size = Math.random() < 0.6 
+                ? Math.random() * 2 + 1
+                : Math.random() < 0.8 
+                    ? Math.random() * 3 + 3
+                    : Math.random() * 4 + 6;
+
+            star.style.width = `${size}px`;
+            star.style.height = `${size}px`;
+            star.style.top = `${Math.random() * 100}vh`;
+            star.style.left = `${Math.random() * 100}vw`;
+
+            const colorRand = Math.random();
+            if (colorRand > 0.85) {
+                star.style.background = '#ffe9a0';
+                star.style.boxShadow = `0 0 ${size * 2}px #ffe9a0`;
+            } else if (colorRand > 0.7) {
+                star.style.background = '#a8d8ff';
+                star.style.boxShadow = `0 0 ${size * 2}px #a8d8ff`;
+            } else {
+                star.style.background = 'white';
+                star.style.boxShadow = `0 0 ${size * 2}px white`;
+            }
+
+            star.style.animationDuration = `${Math.random() * 4 + 2}s`;
+            star.style.animationDelay = `${Math.random() * 5}s`;
+
+            document.body.appendChild(star);
+        }
+    </script>
+</body>
+</html>
